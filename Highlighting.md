@@ -20,3 +20,5 @@ Somewhere on the muck, Character has connected.
 Somewhere on the muck, Character has reconnected.
 Somewhere on the muck, Character has disconnected.
 ```
+
+It takes advantage of regular expression for making matches.
