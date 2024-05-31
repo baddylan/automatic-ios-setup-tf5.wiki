@@ -35,3 +35,4 @@ Somewhere on the muck, Character has connected at 15:40:32.
 Somewhere on the muck, Character has reconnected at 15:40:32.
 Somewhere on the muck, Character has disconnected at 15:40:32.
 ```
+Note: For this to work, please make sure to do `@set me=/_prefs/con_announce_fmt:Somewhere on the muck, %n has %v at %t.` on the muck.
