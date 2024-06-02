@@ -1,11 +1,12 @@
 # The No-Idle script.
 
 I have included a No-Idle script for use with TinyFugue 5, which will allow it to help prevent timing out while actually idle.  
-However, this script will not work without additional configuration to give it the command it needs to work on the MUCK itself.
-
+However, this script will not work without additional configuration to give it the command it needs to work on the MUCK itself.  
 
 > [!CAUTION]
 > Do not use on a MUCK that does not allow anti-idlers/no-idlers/idlers (The name seems to vary from person to person)!!! I am not responsible for the consequences if you decide to do this anyway. Always make sure to check and follow the rules of the MUCK that you're on.
+
+***
 
 ### Setup
 
